@@ -1,4 +1,6 @@
-# # 💫 About Me:
+I am Yuuuubiii
+
+
 👋 Hi, I’m Ayoub Doumnia<br>🎓 International Computer Science Student | University Level<br>💻 Passionate about software development, web applications, and data-driven solutions<br>🌍 Exploring projects that combine creativity & technology<br>📚 Currently learning Kotlin, Flask, and modern web development<br>🚀 Open to collaboration on open-source projects & innovative ideas
 
 
